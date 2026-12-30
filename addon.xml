@@ -12,7 +12,7 @@
     <platform>all</platform>
     <website>https://buddytools.de/media-buddy-v2/</website>
 	<license>GPL-3.0</license>
-    <source>https://github.com/cplehmden-ai/service.media-buddy</source>
+    <source>https://github.com/cplehmden-ai/service.mediabuddy</source>
 	<forum>https://www.kodinerds.net/thread/81553-media-buddy-v2/</forum>
     <assets><icon>icon.png</icon></assets>
   </extension>
