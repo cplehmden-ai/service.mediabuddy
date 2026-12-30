@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_gb\n"
+
+msgctxt "#32000"
+msgid "Connection"
+msgstr "Connection"
+
+msgctxt "#32001"
+msgid "Media-Buddy IPv4 address"
+msgstr "Media-Buddy IPv4 address"
+
+msgctxt "#32002"
+msgid "HTTP port"
+msgstr "HTTP port"
+
+msgctxt "#32003"
+msgid "Kodi device name (optional)"
+msgstr "Kodi device name (optional)"
+

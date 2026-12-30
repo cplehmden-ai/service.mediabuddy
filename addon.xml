@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="service.mediabuddy" name="Media-Buddy Connector" version="2.0.1" provider-name="Lehmden">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Connect Kodi to Media-Buddy</summary>
+    <summary lang="de_DE">Kodi mit Media-Buddy verbinden</summary>
+    <description lang="en_GB">Registers Kodi with Media-Buddy, shares configured media sources and displays notifications. Supports manually requested, targeted library scans with status feedback and read-only identification of TV shows, episodes, movies, music videos and audio tracks.</description>
+    <description lang="de_DE">Registriert Kodi bei Media-Buddy, übermittelt konfigurierte Medienquellen und zeigt Benachrichtigungen an. Unterstützt manuell ausgelöste, gezielte Bibliotheksimporte mit Statusrückmeldung und lesende Identifikation von Serien, Episoden, Spielfilmen, Musikvideos und Musiktiteln.</description>
+    <platform>all</platform>
+    <website>https://buddytools.de/media-buddy-v2/</website>
+	<license>GPL-3.0</license>
+    <source>https://github.com/cplehmden-ai/service.media-buddy</source>
+	<forum>https://www.kodinerds.net/thread/81553-media-buddy-v2/</forum>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>
